@@ -31,4 +31,4 @@ $ xiab -b 2 -p COM3
 pymata_aio Version 2.8	Copyright (c) 2015 Alan Yorinks All rights reserved.
 ```
 
-Here, this board is being specified as being board #2 and the COM port it is using is COM3
+In this example, the board is being specified as being board #2 and the COM port it is using is COM3
