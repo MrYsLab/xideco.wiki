@@ -3,11 +3,11 @@
   * [Installing Python 3.5](https://github.com/MrYsLab/xideco/wiki/Installing-Python-3.5)
   * [Installing the Arduino IDE](https://github.com/MrYsLab/xideco/wiki/Installing-the-Arduino-IDE)
   * [Installing the Scratch Off-Line Editor](https://github.com/MrYsLab/xideco/wiki/Installing-The-Scratch-Offline-Editor)
-  * Installing ZeroMQ
+  * [Installing ZeroMQ](https://github.com/MrYsLab/xideco/wiki/Installing-ZeroMQ)
     * [On Windows](https://github.com/MrYsLab/xideco/wiki/Installing-ZeroMQ-On-Windows)
     * [On Linux](https://github.com/MrYsLab/xideco/wiki/Installing-ZeroMQ-on-Linux)
     * [On Mac](https://github.com/MrYsLab/xideco/wiki/Install-ZeroMQ-on-Mac)
-* [Installing Xideco](https://github.com/MrYsLab/xideco/wiki/Installing-ZeroMQ)
+* [Installing Xideco]
 * [Configuring Xideco](https://github.com/MrYsLab/xideco/wiki/Configuring-Xideco)
 * [Running Xideco](https://github.com/MrYsLab/xideco/wiki/Running-Xideco)
   * [The Xideco Router](https://github.com/MrYsLab/xideco/wiki/Starting-the-Xideco-Router)
