@@ -1,4 +1,12 @@
-When you start the Xideco router using the xirt command, you will console output that will look similar to the following:
+Xideco requires that the file called port_map.py be updated with the IP address of the computer that will be 
+running the Xideco Router.
+
+After installing Xideco, choose the computer that will run the Xideco Router. Open a command window and type:
+```
+xirt
+```
+
+You should see console output that will look similar to the following:
 
 ```
 ~$ xirt
@@ -12,7 +20,7 @@ Set router_ip_address in the port_map to the address printed above.
 ```
 Make note of the IP address. This is address of the computer that the router is running on. 
 
-Then open port_map.py using the path provided, and enter the IP address into the router_ip_address field and then save the file. For Linux and Mac you may need to use sudo to edit the files.
+Then open port_map.py using the path provided, and enter the IP address into the router_ip_address field and then save the file. For Linux and Mac you may need to use _sudo_ to edit the files.
 
 ```
 port_map = {"router_ip_address": "192.168.2.194", "http_port": "50501", "command_publisher_port": "50502", "1": "50503",
