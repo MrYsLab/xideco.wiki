@@ -2,7 +2,11 @@ The Node.js Bridge is optional and was provided to demonstrate that software wri
 
 The demo bridge provided, listens for all commands being sent to board #1 and prints those commands to the console.
 
-Here is the JavaScript code for the bridge:
+To use this bridge, you will need to install node.js, the ZeroMQ API for node.js and MessagePack for node.js on a computer that already has the base ZeroMQ library installed.
+
+It is assumed that you are familiar with node.js and how to install the necessary packages.
+
+If you would like to try out the bridge, here is the JavaScript code.
 ```
 // This is a simple JavaScript Xideco Bridge that subscribes to
 // Scratch control messages destined for board #1.
