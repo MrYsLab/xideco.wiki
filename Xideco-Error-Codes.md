@@ -2,6 +2,11 @@ When executing Xideco Scratch scripts, some debugging information is provided by
 
 ![](https://github.com/MrYsLab/xideco/blob/master/documentation/debugger.png)
 
+## Using the Debugger Block
+Each time a Xideco Scratch block is executed, the Debugger value is set to 0 and if any errors are encountered the Debugger value is updated with the error code. So if you have two sequential blocks executing, and the first has an error condition, the error code will be overwritten when the second block executes.
+
+
+If your script is not working as expected, to use the Debugger block, you may need to separate your blocks and execute them individually to find the error. You can add your blocks one by one, back to the script until you are satisfied all blocks are operating without any detected errors.
 
 <div style="background: #f8f8f8; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%">DIGITAL PIN MODE BLOCK
 1      Pin Must Be Specified as an Integer
