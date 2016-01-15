@@ -1,5 +1,7 @@
 The Xideco router may be run on any computer in the system.
 
+It automatically routes Xideco protocol message to and from all of the Bridge type components.
+
 To start the Xideco Router, open a command window and type:
 
 ```
