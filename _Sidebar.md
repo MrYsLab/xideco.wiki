@@ -9,7 +9,7 @@
     * [On Mac](https://github.com/MrYsLab/xideco/wiki/Install-ZeroMQ-on-Mac)
 * Installing Xideco
 * [Configuring Xideco](https://github.com/MrYsLab/xideco/wiki/Configuring-Xideco)
-* Running Xideco
+* [Running Xideco](https://github.com/MrYsLab/xideco/wiki/Running-Xideco)
   * Starting the Xideco Router
   * Starting the HTTP Bridge
   * Starting the Arduino Bridge
