@@ -1,0 +1,9 @@
+Before installing Xideco, you will need to do the following:
+
+1. Install Python 3.5 or greater on each computer that will connected to the Xideco network.
+1. Install ZeroMQ on each computer that will connected to the Xideco network.
+1. Install Scratch off-line on one computer.
+1. Install the Arduino IDE on one computer.
+1. Upload the Firmata Arduino Script to each Arduino Board.
+
+Instructions for each can be found in the side bar of the Wiki Home Page.
