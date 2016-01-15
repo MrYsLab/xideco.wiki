@@ -1,0 +1,57 @@
+<div style="background: #f8f8f8; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%">DIGITAL PIN MODE BLOCK
+1      Pin Must Be Specified as an Integer
+2      Pin number exceeds the maximum number of pins for the arduino
+3      Pin does not support digital input mode
+4      Pin does not support digital output mode
+5      Pin does support PWM mode
+6      Pin does not support servo mode
+7      Pin does not support tone mode
+8      Pin does not support SONAR mode
+9      Unknown Pin Mode specified
+10     Pin must be input mode to be disabled
+
+ANALOG PIN MODE BLOCK
+11      Pin Must Be Specified as an Integer
+12      Pin is not a valid analog pin
+
+DIGITAL PIN WRITE
+13      Pin Must Be Specified as an Integer
+14      Pin number is invalid
+15      Pin is not configured for digital output
+
+ANALOG PIN WRITE
+16      Pin Must Be Specified as an Integer
+17      Pin number is invalid
+18      Pin is not configured for PWM output
+19      Value must be specified as an integer
+20      Value must be in the range of 0-255
+
+PLAY TONE
+21      Pin Must Be Specified as an Integer
+22      Pin number is not valid
+23      Pin was not properly configured
+24      Frequency must be specified as an integer
+25      Duration must be specified as an integer
+
+NO TONE
+26      Pin Must Be Specified as an Integer
+27     Pin number is not valid
+28      Pin was not properly configured
+
+SERVO POSITION
+29      Pin Must Be Specified as an Integer
+30      Pin number is not valid
+31      Pin was not properly configured
+32      Position must be specified as an integer
+33      Position must be in the range of 0 - 180
+
+DIGITAL_READ (Snap! Only)
+34      Pin Must Be Specified as an Integer
+35      Pin number is not valid
+36      Pin is not properly configured
+
+ANALOG_READ (Snap! Only)
+37      Pin Must Be Specified as an Integer
+38      Pin number is not a valid analog pin number
+39      Pin is not properly configured
+</pre></div>
