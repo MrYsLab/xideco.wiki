@@ -1,3 +1,7 @@
+When executing Xideco Scratch scripts, some debugging information is provided by using the Debugger Block.
+
+
+
 <div style="background: #f8f8f8; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%">DIGITAL PIN MODE BLOCK
 1      Pin Must Be Specified as an Integer
 2      Pin number exceeds the maximum number of pins for the arduino
