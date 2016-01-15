@@ -1,3 +1,5 @@
+The Xideco router may be run on any computer in the system.
+
 To start the Xideco Router, open a command window and type:
 
 ```
