@@ -14,6 +14,9 @@ Scratch Project Files Located at:
 
 port_map.py is located at:
 /usr/local/lib/python3.5/dist-packages/xideco/data_files/port_map
+
 ```
 
 The path to Scratch file projects for all languages is shown on the screen. After starting Scratch, within Scratch click _File/Open_ and select one of the projects in the Scratch projects directory.
+
+There are no command line options for xihb
