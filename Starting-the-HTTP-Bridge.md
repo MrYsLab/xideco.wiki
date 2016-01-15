@@ -1,5 +1,7 @@
 The HTTP Bridge is used to connect the Scratch off-line editor to the Xideco network.
 
+There is one HTTP Bridge instance per system.
+
 **It must be run on the same computer that is running Scratch.**
 
 To start the HTTP Bridge, open a command window and type:
