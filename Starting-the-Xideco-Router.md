@@ -1,4 +1,4 @@
-The Xideco router may be run on any computer in the system.
+The Xideco Router may be run on any computer in the system. There is one Xideco Router instance per system.
 
 It automatically routes Xideco protocol message to and from all of the Bridge type components.
 
