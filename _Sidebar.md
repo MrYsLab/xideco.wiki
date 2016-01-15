@@ -13,5 +13,5 @@
   * [The Xideco Router](https://github.com/MrYsLab/xideco/wiki/Starting-the-Xideco-Router)
   * [The HTTP Bridge](https://github.com/MrYsLab/xideco/wiki/Starting-the-HTTP-Bridge)
   * [The Arduino Bridge](https://github.com/MrYsLab/xideco/wiki/Starting-the-Arduino-Bridge)
-  * Starting the node.js Bridge (optional)
+  * [The Node.js Bridge(https://github.com/MrYsLab/xideco/wiki/Starting-the-Node.js-Bridge) (optional)
   * [Xideco Error Codes](https://github.com/MrYsLab/xideco/wiki/Xideco-Error-Codes)
