@@ -7,7 +7,9 @@ It provides support for:
 1. Piezo tone generation.
 
 
-It is distributed as a zip file. If you downloaded the pyamta_aio distribution from Github and extracted the files, you will find a libraries.zip file in the FirmataPlus directory. You can also directly download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
+It is distributed as a zip file. You can download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
+
+To install:
 
 Open the Arduino IDE and select File/Preferences to determine your _sketchbook_ location. 
 
