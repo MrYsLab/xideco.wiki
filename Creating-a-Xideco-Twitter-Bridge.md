@@ -83,7 +83,7 @@ Click on the Tweet block. You should see "Hello World" appear the xibht.py conso
 
 **5. Create a new bridge, called the Twitter Bridge that subscribes to the new protocol message.**
 
-A new file called xitwitter_bridge.py to receive the twitter generation message from the Xideco Router. Here is the code for this new bridge, and you can find a copy of it [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xitwitter_bridge.py).
+A new file called xitwitter_bridge.py is created. It receives the twitter generation message from the Xideco Router and sends communicates with twitter.com. Here is the salient code for this new bridge, and you can find full  copy of the file [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xitwitter_bridge.py).
 
 This file contains a class called TwitterBridge. The __init__ method connects to the router publisher socket, and subscribes to messages from pseudo board 100.
 
@@ -132,9 +132,9 @@ The second method, run_twitter_bridge, is a forever loop that receives the twitt
 
 Change "YOU@email.com" to your email address
 
-The message receive uses a NOBLOCK command for a non-blocking receive. When _self.subscriber.recv_multipart(zmq.NOBLOCK)_ is called a message is not available, _a zmq.error.Again_ exception is thrown and we catch it, and try again.
+The message receive uses a NOBLOCK command for a non-blocking receive. When _self.subscriber.recv_multipart(zmq.NOBLOCK)_ is called and a  message is not available, _a zmq.error.Again_ exception is thrown. We just need to catch it, and try again.
 
-Notice we have commented out "subprocess.call(command, shell=True)". This is to allow us to test end to end.
+Notice the commented out "subprocess.call(command, shell=True)". This is to allow us to test end to end.
 Note: there are more elegant ways to interface with Twitter - we took the quick and easy way.
 
 **6. Test end to end tweet creation without actually sending out a tweet.**
@@ -153,7 +153,7 @@ Hello World
 
 **7. Create a Tweet in Scratch and verify that it is actually sent.**
 
-Uncomment out subprocess.call(command, shell=True), enter text you would like to Tweet out in the Scratch block and execute the block. You should see the tweet appear in Twitter. 
+Uncomment out subprocess.call(command, shell=True), enter text you would like to Tweet in the Scratch block and execute the block. You should see the tweet appear in Twitter. 
 
 **To Summarize**
 
