@@ -62,3 +62,5 @@ async def tweet(self, request):
         await self.send_command_to_router("100", command_msg)
         return web.Response(body="ok".encode('utf-8'))
 ```
+
+An updated HTTP Bridge for Twitter, called xihbt.py can be found [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py)
