@@ -8,7 +8,7 @@
     * [On Windows](https://github.com/MrYsLab/xideco/wiki/Installing-ZeroMQ-On-Windows)
     * [On Linux](https://github.com/MrYsLab/xideco/wiki/Installing-ZeroMQ-on-Linux)
     * [On Mac](https://github.com/MrYsLab/xideco/wiki/Install-ZeroMQ-on-Mac)
-* Installing Xideco
+* [Installing Xideco](https://github.com/MrYsLab/xideco/wiki/Installing-Xideco)
 * [Configuring Xideco](https://github.com/MrYsLab/xideco/wiki/Configuring-Xideco)
 * [Running Xideco](https://github.com/MrYsLab/xideco/wiki/Running-Xideco)
   * [The Xideco Router](https://github.com/MrYsLab/xideco/wiki/Starting-the-Xideco-Router)
