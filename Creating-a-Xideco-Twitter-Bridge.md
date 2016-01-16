@@ -7,7 +7,7 @@ To demonstrate just how easy it is to add functionality to an existing Xideco sy
 1. Add a custom Twitter block to Scratch.
 1. Update the HTTP Bridge to accept data from the new Scratch block
 1. Create a unique Xideco Twitter protocol message that will be sent to the Xideco Router
-1. Test that Scratch to HTTP Bridge message is received by bridge and a message is prepared to be sent to router. 
+1. Test that Scratch to HTTP Bridge message is received by the bridge and a message is prepared to be sent to router. 
 1. Create a new bridge, called the Twitter Bridge that subscribes to the new protocol message.
 1. Test end to end tweet creation without actually sending out a tweet.
 1. Create a Tweet in Scratch and verify that it is actually sent.
@@ -75,7 +75,7 @@ To process a "tweet" command we need to add a new method that we specified in th
 
 You can find an updated HTTP Bridge file, called xihbt.py, [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py).
 
-**4. Test that Scratch to HTTP Bridge message is received by bridge and a message is prepared to be sent to router.**
+**4. Test that Scratch to HTTP Bridge message is received by the bridge and a message is prepared to be sent to router.**
 
 Start up the modified HTTP Bridge called xihbt.py and load the modified Scratch project into Scratch.
 
