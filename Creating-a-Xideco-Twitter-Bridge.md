@@ -47,6 +47,7 @@ To do so we add a dispatch entry into the HTTP Bridge:
 ```
 app.router.add_route('GET', '/tweet/{message}', self.tweet)
 ```
+**3. Create a unique Xideco Twitter protocol message that will be sent to the Xideco Router**
 
 To process a "tweet" command we need to add a new method that we specified in the line above.
 
@@ -71,4 +72,4 @@ To process a "tweet" command we need to add a new method that we specified in th
         return web.Response(body="ok".encode('utf-8'))
 ```
 
-You can find an updated HTTP Bridge file, called xihbt.py,here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py)
+You can find an updated HTTP Bridge file, called xihbt.py, [here].(https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py)
