@@ -51,16 +51,24 @@ app.router.add_route('GET', '/tweet/{message}', self.tweet)
 To process a "tweet" command we need to add a new method that we specified in the line above.
 
 ```
-async def tweet(self, request):
-        # retrieve the user's Tweet text from the GET request
+    async def tweet(self, request):
+        """
+        Create a tweet command message
+        :param request: command and data from GET request
+        :return: HTTP response
+        """
+        # retrieve the users tweet text  from the GET request
         message = request.match_info.get('message')
+
+        # print the message for debug purposes
         print(message)
 
-        # build a message pack message with the 
-        command = "tweet"
+        # create a msgpack message for the text
         command_msg = umsgpack.packb({u"message":message})
+
+        # Use the pseudo board 100 for message envelope and send the message to the router
         await self.send_command_to_router("100", command_msg)
         return web.Response(body="ok".encode('utf-8'))
 ```
 
-An updated HTTP Bridge for Twitter, called xihbt.py can be found [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py)
+You can find an updated HTTP Bridge file, called xihbt.py,here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py)
