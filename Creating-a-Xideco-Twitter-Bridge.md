@@ -7,7 +7,9 @@ To demonstrate just how easy it is to add functionality to an existing Xideco sy
 1. Add a custom Twitter block to Scratch.
 1. Update the HTTP Bridge to accept data from the new Scratch block
 1. Create a unique Xideco Twitter protocol message that will be sent to the Xideco Router
-1. Create a new bridge, called the Twitter Bridge to subscribe to the new protocol message and when received, send out a live tweet.
+1. Test Scratch to HTTP Bridge sends a message to the Xideco Router1. 
+1. Create a new bridge, called the Twitter Bridge that subscribes to the new protocol message.
+1. Test that a Twee is sent from Scratch
 
 **1. Add a custom Twitter block to Scratch**
 
@@ -37,4 +39,26 @@ Using the updated [extension description file](https://github.com/MrYsLab/xideco
 If you save the project file and load it into Scratch using File/Load in the Scratch editor, you should see the new Tweet block at the bottom of the block stack.
 
 **2. Update the HTTP Bridge to accept data from the new Scratch block**
-The HTTP Bridge contains an instance of an [aiohttp](http://aiohttp.readthedocs.org/en/stable/) HTTP server.
+
+The HTTP Bridge contains an instance of an [aiohttp](http://aiohttp.readthedocs.org/en/stable/) HTTP server. It receives and parses the HTTP GET requests from Scratch, so we need to update the HTTP Bridge to process the "tweet" command.
+
+To do so we add a dispatch entry into the HTTP Bridge:
+
+```
+app.router.add_route('GET', '/tweet/{message}', self.tweet)
+```
+
+To process a "tweet" command we need to add a new method to HTTP Bridge.
+
+```
+async def tweet(self, request):
+        # retrieve the user's Tweet text from the GET request
+        message = request.match_info.get('message')
+        print(message)
+
+        # build a message pack message with the 
+        command = "tweet"
+        command_msg = umsgpack.packb({u"message":message})
+        await self.send_command_to_router("100", command_msg)
+        return web.Response(body="ok".encode('utf-8'))
+```
