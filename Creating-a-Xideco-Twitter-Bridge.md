@@ -79,7 +79,7 @@ You can find an updated HTTP Bridge file, called xihbt.py, [here](https://github
 
 Start up the modified HTTP Bridge called xihbt.py and load the modified Scratch project into Scratch.
 
-Click on the Twee block. You should see "Hello World" appear the xibht.py console window.
+Click on the Tweet block. You should see "Hello World" appear the xibht.py console window.
 
 **5. Create a new bridge, called the Twitter Bridge that subscribes to the new protocol message.**
 
