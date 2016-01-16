@@ -1,4 +1,4 @@
-To demonstrate just how easy it is to add functionality to an existing Xideco system, let's add a "Twitter" block to Scratch and a Twitter Bridge to actually send out live tweets.
+To demonstrate just how easy it is to add functionality to an existing Xideco system, let's add a "Twitter" block to Scratch and a Xideco Twitter Bridge to send out live tweets.
 Steps to Add Twitter Capabilites
 
 Add a custom Twitter block to Scratch.
