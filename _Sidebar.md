@@ -16,4 +16,4 @@
   * [The Arduino Bridge](https://github.com/MrYsLab/xideco/wiki/Starting-the-Arduino-Bridge)
   * [The Node.js Bridge (optional)](https://github.com/MrYsLab/xideco/wiki/The-Node.js-Bridge)
 * [Xideco Error Codes](https://github.com/MrYsLab/xideco/wiki/Xideco-Error-Codes)
-* [**Tutorial - Creating a Xideco Twitter Bridge**]()
+* [**Tutorial - Creating a Xideco Twitter Bridge**](https://github.com/MrYsLab/xideco/wiki/Creating-a-Xideco-Twitter-Bridge)
