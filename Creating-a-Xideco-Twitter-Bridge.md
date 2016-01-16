@@ -9,7 +9,7 @@ To demonstrate just how easy it is to add functionality to an existing Xideco sy
 1. Create a unique Xideco Twitter protocol message that will be sent to the Xideco Router
 1. Create a new bridge, called the Twitter Bridge to subscribe to the new protocol message and when received, send out a live tweet.
 
-**Add a custom Twitter block to Scratch**
+**1. Add a custom Twitter block to Scratch**
 
 Scratch extension blocks are described in a special JSON file. The details of creating such a file can be found [here](http://wiki.scratch.mit.edu/w/images/ExtensionsDoc.HTTP-9-11.pdf).
 
@@ -22,8 +22,16 @@ To add the custom block shown above, the following lines of code were added to [
             "Hello World"
         ],
 ```
+A block is described as follows:
+"" = This is a command block, rectangular in shape.
+
+The next line describes the appearance of the block. There is static text followed by %s. %s creates a text field in the block for the user to interact with.
+
+The next line, "Hello World" is the default text contained in the block when it initially appears on the screen.
 
 Using the updated [extension description file](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/scratch_tweeter.s2e), a project file was created and can be found [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/scratch_tweeter.sb2).
 
 If you save the project file and load it into Scratch using File/Load in the Scratch editor, you should see the new Tweet block at the bottom of the block stack.
 
+**2. Update the HTTP Bridge to accept data from the new Scratch block**
+The HTTP Bridge contains an instance of an [aiohttp](http://aiohttp.readthedocs.org/en/stable/) HTTP server.
