@@ -23,6 +23,7 @@ To add the custom block shown above, the following lines of code were added to [
         ],
 ```
 A block is described as follows:
+
 "" = This is a command block, rectangular in shape.
 
 The next line describes the appearance of the block. There is static text followed by %s. %s creates a text field in the block for the user to interact with.
