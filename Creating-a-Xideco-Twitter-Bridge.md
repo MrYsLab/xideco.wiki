@@ -72,4 +72,15 @@ To process a "tweet" command we need to add a new method that we specified in th
         return web.Response(body="ok".encode('utf-8'))
 ```
 
-You can find an updated HTTP Bridge file, called xihbt.py, [here].(https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py)
+You can find an updated HTTP Bridge file, called xihbt.py, [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py).
+
+**4. Test that Scratch to HTTP Bridge message is received by bridge and a message is prepared to be sent to router.**
+
+Start up the modified HTTP Bridge called xihbt.py and load the modified Scratch project into Scratch.
+
+Click on the Twee block. You should see "Hello World" appear the xibht.py console window.
+
+**5. Create a new bridge, called the Twitter Bridge that subscribes to the new protocol message.**
+
+A new file called xitwitter_bridge.py to receive the twitter generation message from the Xideco Router. Here is the code for this new bridge, and you can find a copy of it [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xitwitter_bridge.py).
+
