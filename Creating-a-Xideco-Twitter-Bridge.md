@@ -154,3 +154,17 @@ Hello World
 **7. Create a Tweet in Scratch and verify that it is actually sent.**
 
 Uncomment out subprocess.call(command, shell=True), enter text you would like to Tweet out in the Scratch block and execute the block. You should see the tweet appear in Twitter. 
+
+**To Summarize**
+
+To add Twitter functionality we:
+1. Added five lines to a Scratch extension description file to create the Tweet block.
+2. Added 1 line to a new HTTP_Bridge file so that the HTTP server would recognize the new Scratch Command.
+3. Added about 7 lines of new code to the modified HTTP_Bridge to process the receipt of the Tweet command.
+4. We created a new xitwitter_bridge file consisting of 2 methods to receive the "generate tweet" message from the modified HTTP_Bridge and to send the tweet.
+
+So with very little code, we were able to add some substantial functionality. 
+Neither the Arduino Bridge nor the Xideco Router needed any modification and we did not have reconfigure the network in any way.
+
+Another thing to note, is that if you had had a Scratch script running, let's say blinking an LED and then started the xitwitter_bridge, the bridge would have started seamlessly without disturbing the running script and enabling the twitter functionality.
+
