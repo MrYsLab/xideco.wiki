@@ -11,6 +11,19 @@ To demonstrate just how easy it is to add functionality to an existing Xideco sy
 
 **Add a custom Twitter block to Scratch**
 
-A Scratch 2.0 Off-Line HTTP extension is described in a JSON file. I am going to identify what I needed to add into an existing extension specification file, to create the new block. If you are interested in learning how create your own extension description,  the details for doing so may be found [here](http://wiki.scratch.mit.edu/w/images/ExtensionsDoc.HTTP-9-11.pdf).
+Scratch extension blocks are described in a special JSON file. The details of creating such a file can be found [here](http://wiki.scratch.mit.edu/w/images/ExtensionsDoc.HTTP-9-11.pdf).
 
-I am not going to go into the details of creating a new extension. You can 
+To add the custom block shown above, the following lines of code were added to [m_s2aio.s2e] (https://github.com/MrYsLab/xideco/blob/master/xideco/data_files/scratch_files/extensions/m_s2aio.s2e):
+
+```
+      [   "",
+            "Enter Your Tweet: %s",
+            "tweet",
+            "Hello World"
+        ],
+```
+
+Using the updated [extension description file](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/scratch_tweeter.s2e), a project file was created and can be found [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/scratch_tweeter.sb2).
+
+If you save the project file and load it into Scratch using File/Load in the Scratch editor, you should see the new Tweet block at the bottom of the block stack.
+
