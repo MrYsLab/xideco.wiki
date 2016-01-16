@@ -10,6 +10,7 @@ To demonstrate just how easy it is to add functionality to an existing Xideco sy
 1. Create a new bridge, called the Twitter Bridge to subscribe to the new protocol message and when received, send out a live tweet.
 
 **Add a custom Twitter block to Scratch**
+
 A Scratch 2.0 Off-Line HTTP extension is described in a JSON file. I am going to identify what I needed to add into an existing extension specification file, to create the new block. If you are interested in learning how create your own extension description,  the details for doing so may be found [here](http://wiki.scratch.mit.edu/w/images/ExtensionsDoc.HTTP-9-11.pdf).
 
 I am not going to go into the details of creating a new extension. You can 
