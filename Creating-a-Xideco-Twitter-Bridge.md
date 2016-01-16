@@ -1,3 +1,5 @@
+![](https://github.com/MrYsLab/xideco/blob/master/documentation/images/twitterBlock.png)
+
 To demonstrate just how easy it is to add functionality to an existing Xideco system, let's add a "Twitter" block to Scratch and a Xideco Twitter Bridge to send out live tweets.
 Steps to Add Twitter Capabilites
 
