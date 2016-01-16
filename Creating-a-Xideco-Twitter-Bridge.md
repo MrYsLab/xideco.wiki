@@ -24,9 +24,11 @@ To add the custom block shown above, the following lines of code were added to [
 ```
 A block is described as follows:
 
-" " = This is a command block, rectangular in shape.
+The first line describes the block type. " " = A command block, rectangular in shape.
 
-The next line describes the appearance of the block. There is static text followed by %s. %s creates a text field in the block for the user to interact with.
+The next line describes the static text of the block ("Enter your Tweet:") and an input field specifier, "%s". The %s will create a text input field within the block.
+
+The third line containing "tweet", specifies the command value that Scratch will attach to the HTTP GET message it generates when the block executes.
 
 The next line, "Hello World" is the default text contained in the block when it initially appears on the screen.
 
