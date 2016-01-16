@@ -75,7 +75,7 @@ To process a "tweet" command we need to add a new method that we specified in th
 
 You can find an updated HTTP Bridge file, called xihbt.py, [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xihbt.py).
 
-**4. Test that Scratch to HTTP Bridge message is received by the bridge and a message is prepared to be sent to router.**
+**4. Test that a Scratch to HTTP Bridge message is received by the bridge and a message is prepared to be sent to router.**
 
 Start up the modified HTTP Bridge called xihbt.py and load the modified Scratch project into Scratch.
 
