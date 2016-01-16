@@ -9,6 +9,7 @@ To demonstrate just how easy it is to add functionality to an existing Xideco sy
 1. Create a unique Xideco Twitter protocol message that will be sent to the Xideco Router
 1. Test that Scratch to HTTP Bridge message is received by bridge and a message is prepared to be sent to router. 
 1. Create a new bridge, called the Twitter Bridge that subscribes to the new protocol message.
+1. Test end to end tweet creation without actually sending out a tweet.
 1. Create a Tweet in Scratch and verify that it is actually sent.
 
 **1. Add a custom Twitter block to Scratch**
@@ -122,11 +123,34 @@ The second method, run_twitter_bridge, is a forever loop that receives the twitt
             message = self.payload["message"]
             print(message)
 
-            command = 'twitter -eMisterYsLab@gmail.com set %s' % message
+            command = 'twitter -eYOU@email.com set %s' % message
             # subprocess.call(command, shell=True)
             time.sleep(.001)
         except zmq.error.Again:
             time.sleep(.001)
 ```
 
+Change "YOU@email.com" to your email address
+
 The message receive uses a NOBLOCK command for a non-blocking receive. When _self.subscriber.recv_multipart(zmq.NOBLOCK)_ is called a message is not available, _a zmq.error.Again_ exception is thrown and we catch it, and try again.
+
+Notice we have commented out "subprocess.call(command, shell=True)". This is to allow us to test end to end.
+Note: there are more elegant ways to interface with Twitter - we took the quick and easy way.
+
+**6. Test end to end tweet creation without actually sending out a tweet.**
+
+With subprocess.call(command,shell=True) commented out, start up xirt, xihbt and xitwitter_bridge. Load the twitter Scratch project into Scratch and execute the Twitter block.
+
+You should see something like the following in the xitwitter_bridge console:
+
+```
+xitwitter_bridge.py
+[b'A100'] {'message': 'Hello World'}
+Hello World
+[b'A100'] {'message': 'Hello World'}
+Hello World
+```
+
+**7. Create a Tweet in Scratch and verify that it is actually sent.**
+
+Uncomment out subprocess.call(command, shell=True), enter text you would like to Tweet out in the Scratch block and execute the block. You should see the tweet appear in Twitter. 
