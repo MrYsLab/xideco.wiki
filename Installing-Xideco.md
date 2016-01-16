@@ -1,1 +1,1 @@
-Coming very soon!
+Coming very soon! It won't be long now!
