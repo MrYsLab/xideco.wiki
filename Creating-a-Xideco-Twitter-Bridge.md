@@ -84,3 +84,49 @@ Click on the Twee block. You should see "Hello World" appear the xibht.py consol
 
 A new file called xitwitter_bridge.py to receive the twitter generation message from the Xideco Router. Here is the code for this new bridge, and you can find a copy of it [here](https://github.com/MrYsLab/xideco/blob/master/experiments/xideco_tweeter/xitwitter_bridge.py).
 
+This file contains a class called TwitterBridge. The __init__ method connects to the router publisher socket, and subscribes to messages from pseudo board 100.
+
+```
+class TwitterBridge:
+    """
+    The Twitter Bridge provides the protocol bridge between Xideco and a Twitter generation request from Scratch
+    """
+    def __init__(self):
+        """
+        :param pymata_board: Pymata-aio instance
+        :param board_num: Arduino Board Number (1-10)
+        :return:
+        """
+        # establish the zeriomq sub and pub sockets
+
+        self.context = zmq.Context()
+        self.subscriber = self.context.socket(zmq.SUB)
+        connect_string = "tcp://" + port_map.port_map['router_ip_address'] + ':' + port_map.port_map[
+            'command_publisher_port']
+        self.subscriber.connect(connect_string)
+
+        # subscribe to the "twitter topic"
+        env_string = "A100"
+        envelope = env_string.encode()
+        self.subscriber.setsockopt(zmq.SUBSCRIBE, envelope)
+```
+
+The second method, run_twitter_bridge, is a forever loop that receives the twitter commands destined for pseudo board 100. 
+
+```
+    def run_twitter_bridge(self):
+        try:
+            msg = self.subscriber.recv_multipart(zmq.NOBLOCK)
+            self.payload = umsgpack.unpackb(msg[1])
+            print("[%s] %s" % (msg[0], self.payload))
+            message = self.payload["message"]
+            print(message)
+
+            command = 'twitter -eMisterYsLab@gmail.com set %s' % message
+            # subprocess.call(command, shell=True)
+            time.sleep(.001)
+        except zmq.error.Again:
+            time.sleep(.001)
+```
+
+The message receive uses a NOBLOCK command for a non-blocking receive. When _self.subscriber.recv_multipart(zmq.NOBLOCK)_ is called a message is not available, _a zmq.error.Again_ exception is thrown and we catch it, and try again.
