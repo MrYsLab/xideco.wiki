@@ -22,4 +22,4 @@ Here are the steps necessary to build and install ZeroMQ on Ubuntu, BeagleBone B
 1. make
 1. sudo make install
 1. sudo ldconfig
-1. reboo
+1. reboot
