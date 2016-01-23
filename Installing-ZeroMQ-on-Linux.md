@@ -2,7 +2,7 @@ Here are the steps necessary to build and install ZeroMQ on Ubuntu, BeagleBone B
 
 1. sudo apt-get update
 1. sudo apt-get upgrade
-1. sudo apt-get install python3.5-dev
+1. sudo apt-get install python3.5-dev  (not available for Raspberry Pi)
 1. cd
 1. sudo apt-get install libtool pkg-config build-essential autoconf automake
 1. mkdir build
