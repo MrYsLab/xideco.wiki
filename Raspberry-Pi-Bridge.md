@@ -19,3 +19,5 @@ Then start the Raspberry Pi Bridge by typing:
 ```
 xirb
 ```
+
+Note: There are some differences in the way to interact with the Scratch blocks when using xirb. These differences [can be found here.](https://github.com/MrYsLab/xideco/wiki/Scratch-Blocks)
