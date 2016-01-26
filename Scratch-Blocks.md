@@ -8,3 +8,13 @@ Please note: Currently only Scratch is supported. Blocks for Snap! will be avail
 
 [Click here for block documentation](https://github.com/MrYsLab/s2aio/wiki/s2aio-Programming-Blocks).
 
+### Raspberry PI Specifics
+
+The Raspberry PI SONAR support requires the use of 2 pins as opposed to the Arduino which utilizes a single pin. To accommodate inputting 2 pins, use the following convention:
+
+pin1.pin2
+
+So for example if you are using GPIO 4 for the trigger and GPIO 17 for the echo, the pin number is specified as:
+4.17
+
+To retrieve Sonar values, use the trigger pin number in the Read Digital Pin  block.
