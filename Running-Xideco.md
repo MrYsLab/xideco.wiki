@@ -6,5 +6,7 @@ The suggested order is the Arduino Bridge and or the Raspberry Pi Bridge, the Xi
 
 Once all components are up and running, you can start the Scratch off-line editor.
 
+The Scratch blocks are [discussed here](https://github.com/MrYsLab/xideco/wiki/Scratch-Blocks).
+
 
 
