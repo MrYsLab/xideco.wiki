@@ -7,7 +7,7 @@ Before using the Raspberry Pi Bridge, you will need to install and configure the
 * [Install Xideco](https://github.com/MrYsLab/xideco/wiki/Installing-Xideco)
 * [Configure the Xideco Port Map](https://github.com/MrYsLab/xideco/wiki/Configuring-Xideco)
 
-The entire installation process is rather lengthy. I used a Raspberry Pi B+ and it took about 3.5 hours. 
+The entire installation process is rather lengthy. I used a Raspberry Pi B+ and it took about 3.5 hours. It should be considerably faster on a PI 2.
 
 To start the Raspberry Pi Bridge, first start the PIGPIO daemon by typing:
 ```
