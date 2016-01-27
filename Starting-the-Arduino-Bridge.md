@@ -19,7 +19,7 @@ optional arguments:
 
 The BOARD NUMBER is the board number you will select when using the Scratch Extension Blocks.
 
-![](https://github.com/MrYsLab/xideco/blob/master/documentation/boardSelections.png)
+![](https://github.com/MrYsLab/xideco/blob/master/documentation/images/boardSelections.png)
 
 The COMPORT option is used whenever you have more than one Arduino plugged into a single computer. If you are using multiple Arduino boards, but all are plugged into different computers, using this parameter is optional. 
 
