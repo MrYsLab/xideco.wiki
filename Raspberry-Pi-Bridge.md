@@ -16,6 +16,11 @@ To start the Raspberry Pi Bridge, first start the PIGPIO daemon by typing:
 sudo pigpiod
 ```
 
+The command to start the Raspberry Pi Bridge is:
+```
+xirb
+```
+
 The command accepts 1 command line options. To see a help screen type: xiab -h
 
 ```
