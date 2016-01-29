@@ -14,6 +14,17 @@ I will be documenting the full setup procedure from a clean image install.
 1. sudo apt-get install build-essential libncursesw5-dev libgdbm-dev libc6-dev
 1. sudo apt-get install zlib1g-dev libsqlite3-dev tk-dev
 1. sudo apt-get install libssl-dev openssl
+1. cd ~
+1. mkdir build
+1. cd build
+1. wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz
+1. tar -zxvf Python-3.5.0.tgz
+1. cd Python-3.5.1
+1. ./configure
+1. make
+1. sudo make install
+1. Verify that python 3.5 was installed by typing python3 
+
 
 ## **Supported Pins:**
 
