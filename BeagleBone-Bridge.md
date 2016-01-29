@@ -23,7 +23,8 @@ I will be documenting the full setup procedure from a clean image install.
 1. ./configure
 1. make
 1. sudo make install
-1. Verify that python 3.5 was installed by typing python3 
+1. Verify that python 3.5 was installed by typing python3
+1. sudo pip3 install Adafruit_BBIO
 
 
 ## **Supported Pins:**
@@ -47,5 +48,4 @@ I will be documenting the full setup procedure from a clean image install.
 
 ### **Analog (ALL)**
 * P9_33, P9_35, P9_36, P9_37, P9_38, P9_39, P9_40
-
 
