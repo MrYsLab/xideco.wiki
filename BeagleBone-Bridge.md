@@ -3,7 +3,7 @@
 |:------------------:|:-----------:|
 | Digital Write      | Complete    |
 | Analog (PWM) Write | In Progress |
-| Digital Read       | In Progress |
+| Digital Read       | Complete    |
 | Analog Read        | In Progress |
 | Tone               | In Progress |
 | Tone Off           | In Progress |
