@@ -4,13 +4,16 @@ I am using the 2015-11-12 Debian 7.9 image. I tried the 8.3 image and the device
 
 I will be documenting the full setup procedure from a clean image install.
 
-1. ssh in as root
+1. log in as debian (I used ssh)
 1. sudo apt-get update
 1. sudo apt-get upgrade
 1. sudo apt-get dist-upgrade
-1. dpkg-reconfigure tzdata
+1. sudo dpkg-reconfigure tzdata
 1. sudo apt-get install build-essential python-dev python-setuptools python-pip python-smbus -y
 1. sudo pip install Adafruit_BBIO
+1. sudo apt-get install build-essential libncursesw5-dev libgdbm-dev libc6-dev
+1. sudo apt-get install zlib1g-dev libsqlite3-dev tk-dev
+1. sudo apt-get install libssl-dev openssl
 
 ## **Supported Pins:**
 
