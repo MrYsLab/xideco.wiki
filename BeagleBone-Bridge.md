@@ -4,10 +4,13 @@ I am using the 2015-11-12 Debian 7.9 image. I tried the 8.3 image and the device
 
 I will be documenting the full setup procedure from a clean image install.
 
-ssh in as root
-sudo apt-get update
-sudo apt-get upgrade
-
+1. ssh in as root
+1. sudo apt-get update
+1. sudo apt-get upgrade
+1. sudo apt-get dist-upgrade
+1. dpkg-reconfigure tzdata
+1. sudo apt-get install build-essential python-dev python-setuptools python-pip python-smbus -y
+1. sudo pip install Adafruit_BBIO
 
 ## **Supported Pins:**
 
@@ -30,6 +33,5 @@ sudo apt-get upgrade
 
 ### **Analog (ALL)**
 * P9_33, P9_35, P9_36, P9_37, P9_38, P9_39, P9_40
-
 
 
