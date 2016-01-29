@@ -1,5 +1,9 @@
 # Work in progress
 
+I am using the 2015-11-12 Debian 7.9 image. I tried the 8.3 image and the device trees are not setup correctly for PWM.
+
+I will be documenting the full setup procedure from a clean image install.
+
 ## **Supported Pins:**
 
 ### **BeagleBone BLACK GPIO :**
