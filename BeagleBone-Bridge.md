@@ -4,6 +4,11 @@ I am using the 2015-11-12 Debian 7.9 image. I tried the 8.3 image and the device
 
 I will be documenting the full setup procedure from a clean image install.
 
+ssh in as root
+sudo apt-get update
+sudo apt-get upgrade
+
+
 ## **Supported Pins:**
 
 ### **BeagleBone BLACK GPIO :**
