@@ -4,7 +4,7 @@
 | Digital Write      | Complete    |
 | Analog (PWM) Write | Complete    |
 | Digital Read       | Complete    |
-| Analog Read        | In Progress |
+| Analog Read        | Complete    |
 | Tone               | In Progress |
 | Tone Off           | In Progress |
 | Servo              | In Progress |
