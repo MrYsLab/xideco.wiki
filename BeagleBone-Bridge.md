@@ -7,7 +7,7 @@
 | Analog Read        | Complete    |
 | Tone               | In Progress |
 | Tone Off           | In Progress |
-| Servo              | In Progress |
+| Servo              | Complete    |
 | SONAR              | In Progress |
 
 I am using the 2015-11-12 Debian 7.9 image. I tried the 8.3 image and the device trees are not setup correctly for PWM.
