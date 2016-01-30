@@ -47,8 +47,8 @@ I will be documenting the full setup procedure from a clean image install.
 
 
 
-### **PWM**
-* P9_14, P9_16, P9_21, P9_22, P9_29, P9_31, P9_42
+### **PWM / Servo**
+* P9_14, P9_16, P9_21, P9_22, P9_42, P8_13, P8_19
 
 ### **Analog**
 * P9_33, P9_35, P9_36, P9_37, P9_38, P9_39, P9_40
