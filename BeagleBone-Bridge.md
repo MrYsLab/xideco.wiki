@@ -2,7 +2,7 @@
 |        Task        |    Status   |
 |:------------------:|:-----------:|
 | Digital Write      | Complete    |
-| Analog (PWM) Write | In Progress |
+| Analog (PWM) Write | Complete    |
 | Digital Read       | Complete    |
 | Analog Read        | In Progress |
 | Tone               | In Progress |
