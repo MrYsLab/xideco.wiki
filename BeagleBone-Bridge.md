@@ -5,8 +5,8 @@
 | Analog (PWM) Write | Complete    |
 | Digital Read       | Complete    |
 | Analog Read        | Complete    |
-| Tone               | In Progress |
-| Tone Off           | In Progress |
+| Tone               | Complete    |
+| Tone Off           | Complete    |
 | Servo              | Complete    |
 | SONAR              | In Progress |
 
