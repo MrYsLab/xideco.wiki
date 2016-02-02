@@ -1,4 +1,4 @@
-# Work in progress
+# Feature Status
 |        Task        |    Status   |
 |:------------------:|:-----------:|
 | Digital Write      | Complete    |
@@ -8,7 +8,7 @@
 | Tone               | Complete    |
 | Tone Off           | Complete    |
 | Servo              | Complete    |
-| SONAR              | In Progress |
+| SONAR              | HC-SR04 Currently not supported, but [GP2Y0A21YK0F](https://www.adafruit.com/products/164) is supported and complete |
 
 I am using the 2015-11-12 Debian 7.9 image. I tried the 8.3 image and the device trees are not setup correctly for PWM.
 
