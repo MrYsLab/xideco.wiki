@@ -41,7 +41,7 @@ Note: There are some differences in the way to interact with the Scratch blocks 
 ### Wiring Up the RPi for Sonar Operation
 [This page contains wiring instructions](http://www.modmypi.com/blog/hc-sr04-ultrasonic-range-sensor-on-the-raspberry-pi). Adjust the pins to match those that you picked.
 
-### Wiring Up the RPi for PCF8591 YL-40]
+### Wiring Up the RPi for PCF8591 YL-40
 
 | YL-40| RPi|
 | ------------- |-------------| 
