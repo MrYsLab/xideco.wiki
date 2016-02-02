@@ -103,3 +103,40 @@ SERVO POSITION
 7-1      Pin number is invalid
 7-2      Pin is not configured for output
 </pre></div>
+
+**BeagleBone Black Error Messages**
+<div style="background: #f8f8f8; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%">DIGITAL PIN MODE BLOCK
+1-0      No Error Detected
+1-1      Illegal Pin Number
+1-2      Pin does not support selected mode
+
+ANALOG PIN MODE BLOCK
+2-0      No Error Detected
+2-1      Illegal Pin Number - must be in range of 0-3
+
+DIGITAL PIN WRITE
+3-0      No Error Detected
+3-1      Pin number is invalid
+3-2      Pin is not configured for digital output
+
+ANALOG PIN WRITE
+4-0      No Error Detected
+4-1      Pin number is invalid
+4-2      Pin has been disabled
+4-3      Data value is out of range. Must be 0-100
+
+PLAY TONE
+5-0      No Error Detected
+5-1      Pin number is invalid
+5-2      Pin has been disabled
+
+NO TONE
+6-0      No Error Detected
+6-1      Pin number is invalid
+6-2      Pin has been disabled
+
+SERVO POSITION
+7-0      No Error Detected
+7-1      Pin number is invalid
+7-2      Pin is not configured for output
+</pre></div>
