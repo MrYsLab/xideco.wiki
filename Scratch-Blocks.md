@@ -18,3 +18,6 @@ So for example if you are using GPIO 4 for the trigger and GPIO 17 for the echo,
 4.17
 
 To retrieve Sonar values, use the trigger pin number in the Read Digital Pin  block.
+
+### BeagleBone Black Specifics
+The HC-SR04 Distance module is not currently supported but the [GP2Y0A21YK0F](https://www.adafruit.com/products/164) Infrared distance sensor is. Distances are reported in centimeters. A wiring diagram can be [found here](https://github.com/MrYsLab/xideco/blob/bbbBridge/documentation/images/BBB_infraredWiring.png).
