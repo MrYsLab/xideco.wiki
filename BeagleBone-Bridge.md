@@ -1,3 +1,5 @@
+The BeagleBone Black Bridge is used to connect a BeagleBone Black board to the Xideco network. Each BeagleBone Black board will have its own associated BeagleBone Black Bridge.
+
 Before using the BeagleBone Bridge, you will need to install and configure the necessary components on your BeagleBone Black. 
 
 * [Install Python 3.5 or 3.5.1](http://bohdan-danishevsky.blogspot.com/2015/10/building-python-35-on-raspberry-pi-2.html)  (45 Minutes)
