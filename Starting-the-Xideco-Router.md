@@ -20,4 +20,25 @@ port_map.py is located at:
 Set router_ip_address in the port_map to the address printed above.
 ```
 
+When version 0.4.0 is released, the console output should look like:
+
+```
+~$ xirt
+Xideco Router
+
+******************************************
+Using router IP address = 192.168.2.192
+******************************************
+
+If using the port map, port_map.py is located at:
+
+/usr/local/lib/python3.5/dist-packages/xideco/data_files/port_map
+
+NOTE: The path to port_map.py may be different for each Operating System/Computer
+
+Set the router_ip_address entry in port_map.py to the address printed above
+for each computer running Xideco, or optionally set the address manually for each Xideco module
+using the command line options.
+```
+
 There are no command line options for xirt.
