@@ -1,3 +1,11 @@
+Before using the BeagleBone Bridge, you will need to install and configure the necessary components on your BeagleBone Black. 
+
+Install Python 3.5 or 3.5.1 (45 Minutes)
+Install ZeroMQ (40 Minutes)
+Install Xideco (6 Minutes)
+Configure the Xideco Port Map (1 Minute)
+Approximately 90 minutes for an entire install.
+
 ## Notes:
  For distance measurement on the BeagleBone Black, a [GP2Y0A21YK0F](https://www.adafruit.com/products/164) infrared sensor is used instead of an HC-SR04 ultrasonic sensor. The sensor is configured using the Sonar selection under the Digital Pin Selection block, but an Analog Input pin must be specified. To read the distance, use the Read Analog block for the pin specified. For a wiring diagram [look here](https://github.com/MrYsLab/xideco/blob/bbbBridge/documentation/images/BBB_infraredWiring.png).
 
