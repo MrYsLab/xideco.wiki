@@ -43,8 +43,9 @@ optional arguments:
   -r ROUTER_IP_ADDRESS  Router IP Address
 
 ```
-The BOARD NUMBER is the board number you will select when using the Scratch Extension Blocks.
-Then start the Raspberry Pi Bridge by typing:
+The BOARD NUMBER is the board number you will select when using the Scratch Extension Blocks, or when a Xideco application needs to differentiate boards from one another.
+
+![](https://github.com/MrYsLab/xideco/blob/master/documentation/images/boardSelections.png)
 
 
 Note: There are some differences in the way to interact with the Scratch blocks when using xirb. These differences [can be found here.](https://github.com/MrYsLab/xideco/wiki/Scratch-Blocks)
