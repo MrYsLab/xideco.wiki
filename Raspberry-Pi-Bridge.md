@@ -31,7 +31,18 @@ optional arguments:
   -h, --help       show this help message and exit
   -b BOARD_NUMBER  Board Number - 1 through 10
 ```
+For version 0.4.0 this will be:
 
+```
+$ ./xirb.py -h
+usage: xirb.py [-h] [-b BOARD_NUMBER] [-r ROUTER_IP_ADDRESS]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -b BOARD_NUMBER       Board Number - 1 through 10
+  -r ROUTER_IP_ADDRESS  Router IP Address
+
+```
 The BOARD NUMBER is the board number you will select when using the Scratch Extension Blocks.
 Then start the Raspberry Pi Bridge by typing:
 
