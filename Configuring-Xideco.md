@@ -51,7 +51,7 @@ port_map = {"router_ip_address": "192.168.2.194", "http_port": "50501", "command
 
 ## Every computer that is running Xideco, must have its port_map.py file updated with this same address!
 
-For Version 4, the port map format has been simplified. You may either update the port_map.py file with the IP address f your router, or you may enter the router IP address through command line options when starting each Xideco module.
+For Version 0.4.0, the port map format has been simplified. You may either update the port_map.py file with the IP address f your router, or you may enter the router IP address through command line options when starting each Xideco module.
 
 ```
 port_map = {"router_ip_address": "192.168.2.192",
