@@ -20,7 +20,7 @@ Set router_ip_address in the port_map to the address printed above.
 ```
 Make note of the IP address. This is address of the computer that the router is running on. 
 
-For version 4, when published, the output will be:
+For version 0.4.0, when published, the output will be:
 
 ```
 Xideco Router
