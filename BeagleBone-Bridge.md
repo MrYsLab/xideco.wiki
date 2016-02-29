@@ -7,7 +7,12 @@ Before using the BeagleBone Bridge, you will need to install and configure the n
 * [Install Xideco](https://github.com/MrYsLab/xideco/wiki/Installing-Xideco) (6 Minutes)
 * [Configure the Xideco Port Map](https://github.com/MrYsLab/xideco/wiki/Configuring-Xideco) (1 Minute)
 
-To start the BeagleBone Black Bridge
+The command to start the BeagleBone Black Bridge is:
+```
+xibb
+```
+
+
 ## Notes:
  For distance measurement on the BeagleBone Black, a [GP2Y0A21YK0F](https://www.adafruit.com/products/164) infrared sensor is used instead of an HC-SR04 ultrasonic sensor. The sensor is configured using the Sonar selection under the Digital Pin Selection block, but an Analog Input pin must be specified. To read the distance, use the Read Analog block for the pin specified. For a wiring diagram [look here](https://github.com/MrYsLab/xideco/blob/bbbBridge/documentation/images/BBB_infraredWiring.png).
 
