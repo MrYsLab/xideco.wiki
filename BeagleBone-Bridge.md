@@ -12,6 +12,20 @@ The command to start the BeagleBone Black Bridge is:
 xibb
 ```
 
+Command line options are:
+```
+xibb
+
+usage: xibb.py [-h] [-b BOARD_NUMBER] [-p POLARITY] [-r ROUTER_IP_ADDRESS]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -b BOARD_NUMBER       Board Number - 1 through 10
+  -p POLARITY           Servo polarity: p or n
+  -r ROUTER_IP_ADDRESS  Router IP Address
+
+```
+
 
 ## Notes:
  For distance measurement on the BeagleBone Black, a [GP2Y0A21YK0F](https://www.adafruit.com/products/164) infrared sensor is used instead of an HC-SR04 ultrasonic sensor. The sensor is configured using the Sonar selection under the Digital Pin Selection block, but an Analog Input pin must be specified. To read the distance, use the Read Analog block for the pin specified. For a wiring diagram [look here](https://github.com/MrYsLab/xideco/blob/bbbBridge/documentation/images/BBB_infraredWiring.png).
