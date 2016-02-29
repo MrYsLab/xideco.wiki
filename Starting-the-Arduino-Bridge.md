@@ -5,7 +5,7 @@ The command to start the Arduino Bridge is:
 xiab
 ```
 
-The command accepts 2 command line options. To see a help screen type: xiab -h
+The command accepts command line options. To see a help screen type: xiab -h
 
 ```
 ~$ xiab -h
