@@ -17,7 +17,7 @@ optional arguments:
   -p COMPORT       Arduino COM port - e.g. /dev/ttyACMO or COM3
 ```
 
-The BOARD NUMBER is the board number you will select when using the Scratch Extension Blocks.
+The BOARD NUMBER is the board number you will select when using the Scratch Extension Blocks, or when a Xideco application needs to differentiate boards from one another.
 
 ![](https://github.com/MrYsLab/xideco/blob/master/documentation/images/boardSelections.png)
 
