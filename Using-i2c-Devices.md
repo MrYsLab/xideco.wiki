@@ -1,1 +1,1 @@
-Xideco uses a single common i2c device object to communicate with one or more i2c devices on one or more boards. 
+Xideco uses a single common i2c device object to communicate with one or more i2c devices on one or more boards. For Arduino and Raspberry Pi, i2c support is included with xiab and xirb.
