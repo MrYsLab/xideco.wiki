@@ -19,5 +19,7 @@
   * [Raspberry Pi Bridge](https://github.com/MrYsLab/xideco/wiki/Raspberry-Pi-Bridge)
   * [The Node.js Bridge (optional)](https://github.com/MrYsLab/xideco/wiki/The-Node.js-Bridge)
   * [The Scratch Blocks](https://github.com/MrYsLab/xideco/wiki/Scratch-Blocks)
-* [Xideco Error Codes](https://github.com/MrYsLab/xideco/wiki/Xideco-Error-Codes)
+* [i2c Devices](https://github.com/MrYsLab/xideco/wiki/Using-i2c-Devices)
+  * [ADXL345 Accelerometer]()
+* [Xideco Scratch Error Codes](https://github.com/MrYsLab/xideco/wiki/Xideco-Error-Codes)
 * [**Tutorial - Creating a Xideco Twitter Bridge**](https://github.com/MrYsLab/xideco/wiki/Creating-a-Xideco-Twitter-Bridge)
