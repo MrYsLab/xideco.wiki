@@ -23,7 +23,9 @@ def data_callback(data):
     # print(data['x_a'], data['y_a'], data['z_a'])
 
 
-# instantiate the device forcing the routing IP address and sending the data publisher envelope to 'z'
+# instantiate the device forcing the routing IP address and setting the data publisher
+envelope to 'z'
+
 device = ADXL345('192.168.2.192', data_publish_envelope='z')
 
 try:
@@ -60,7 +62,7 @@ try:
     device.start_continuous(.001)
     time.sleep(3)
 
-    # Halt and then read read the last data reported
+    # Halt and then read the last data reported
     print('halting and reading the last value reported then wait 2 seconds')
     device.stop_continuous()
     print(device.get_last_data())
@@ -75,7 +77,7 @@ except KeyboardInterrupt:
     sys.exit(0)
 ```
 
-Here is a simple ZeroMQ subscriber for the 'z' message envelopes published by the code above.
+Here is a simple ZeroMQ subscriber for the 'z' message envelopes published by the code above. Please note that the router IP address is hardcoded for this example.
 
 ```
 # adxl345_monitor.py
@@ -84,23 +86,49 @@ import zmq
 import time
 import sys
 
+# connect to the router's publisher port (we are subscribing to it)
 context = zmq.Context()
 subscriber = context.socket(zmq.SUB)
 connect_string = 'tcp://192.168.2.192:43125'
 subscriber.connect(connect_string)
 
+# set a filter for all mesages with the 'z' envelope
 env_string = 'z'
 envelope = env_string.encode()
 subscriber.setsockopt(zmq.SUBSCRIBE, envelope)
 
-try:
-    msg = subscriber.recv_multipart(zmq.NOBLOCK)
-    payload = umsgpack.unpackb(msg[1])
-    print(payload)
-except KeyboardInterrupt:
-    subscriber.close()
-    context.term()
-    sys.exit(0)
-except zmq.error.Again:
-    time.sleep(.001)
+# sit in a loop receiving output from the adxl345.
+while True:
+    try:
+        msg = subscriber.recv_multipart(zmq.NOBLOCK)
+        payload = umsgpack.unpackb(msg[1])
+        print(payload)
+    except KeyboardInterrupt:
+        subscriber.close()
+        context.term()
+        sys.exit(0)
+    # if no message is available, zeromq will throw this exception
+    except zmq.error.Again:
+        time.sleep(.001)
+
+
+```
+
+Here is some output from the simple subscriber:
+
+```
+{'pitch': 2, 'z_g': 0.096, 'board': 1, 'z_a': 0.9414, 'x_g': -0.004, 'y_a': -0.0785, 'y_raw': -2, 'roll': -4,
+ 'y_g': -0.008, 'x_a': -0.0392, 'x_raw': -1, 'z_raw': 24}
+{'pitch': 2, 'z_g': 0.104, 'board': 1, 'z_a': 1.0199, 'x_g': -0.004, 'y_a': -0.0785, 'y_raw': -2, 'roll': -4,
+ 'y_g': -0.008, 'x_a': -0.0392, 'x_raw': -1, 'z_raw': 26}
+{'pitch': 2, 'z_g': 0.112, 'board': 1, 'z_a': 1.0983, 'x_g': -0.004, 'y_a': -0.1177, 'y_raw': -3, 'roll': -6,
+ 'y_g': -0.012, 'x_a': -0.0392, 'x_raw': -1, 'z_raw': 28}
+{'pitch': 0, 'z_g': 0.108, 'board': 1, 'z_a': 1.0591, 'x_g': 0.0, 'y_a': -0.1569, 'y_raw': -4, 'roll': -8,
+ 'y_g': -0.016, 'x_a': 0.0, 'x_raw': 0, 'z_raw': 27}
+{'pitch': 0, 'z_g': 0.104, 'board': 1, 'z_a': 1.0199, 'x_g': 0.0, 'y_a': -0.1177, 'y_raw': -3, 'roll': -6,
+ 'y_g': -0.012, 'x_a': 0.0, 'x_raw': 0, 'z_raw': 26}
+{'pitch': 0, 'z_g': 0.104, 'board': 1, 'z_a': 1.0199, 'x_g': 0.0, 'y_a': -0.1177, 'y_raw': -3, 'roll': -6,
+ 'y_g': -0.012, 'x_a': 0.0, 'x_raw': 0, 'z_raw': 26}
+{'pitch': 0, 'z_g': 0.104, 'board': 1, 'z_a': 1.0199, 'x_g': 0.0, 'y_a': -0.1569, 'y_raw': -4, 'roll': -8,
+ 'y_g': -0.016, 'x_a': 0.0, 'x_raw': 0, 'z_raw': 26}
 ```
