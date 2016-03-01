@@ -3,3 +3,5 @@ Xideco uses a single, common, Python3 based i2c device object to communicate wit
 For Arduino and Raspberry Pi, i2c support is included with [xiab](https://github.com/MrYsLab/xideco/wiki/Starting-the-Arduino-Bridge) and [xirb](https://github.com/MrYsLab/xideco/wiki/Raspberry-Pi-Bridge). You would just start the bridges as described by the previous links.
 
 To support i2c on the BeagleBone Black, a separate ["Bridge"](https://github.com/MrYsLab/xideco/wiki/BeagleBone-i2c-Interface) needs to be run since the BeagleBone Black support library from i2c is limited to running with Python2. The same i2c device controller application used to control Arduino and Raspberry Pi boards is used without modification and can control the BeagleBone Black simultaneously with the other boards. In addition, the [BeagleBone Black Bridge](https://github.com/MrYsLab/xideco/wiki/BeagleBone-Bridge) may be run at the same time to control GPIO and analog functionality.
+
+For more detail, please refer to the [ADXL45 Accelerometer page] (https://github.com/MrYsLab/xideco/wiki/ADXL345-Accelerometer)
