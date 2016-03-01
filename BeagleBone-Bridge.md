@@ -9,12 +9,12 @@ Before using the BeagleBone Bridge, you will need to install and configure the n
 
 The command to start the BeagleBone Black Bridge is:
 ```
-xibb
+sudo xibb
 ```
-
+You must run with root privileges.
 Command line options are:
 ```
-xibb
+sudo xibb -h
 
 usage: xibb.py [-h] [-b BOARD_NUMBER] [-p POLARITY] [-r ROUTER_IP_ADDRESS]
 
