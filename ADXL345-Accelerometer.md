@@ -15,10 +15,9 @@ Here is some sample code utilizing this class. It is provided at the bottom of t
 ```
 # a sample callback routine
 def data_callback(data):
-    p = data['pitch'] * math.pi / 180
-    r = data['roll'] * math.pi / 180
+    p = data['pitch'] 
+    r = data['roll'] 
     print('Pitch: {0}, Roll: {1}.'.format(p, r))
-    # print('Pitch: {0}, Roll: {1}.'.format(r, p))
     # print(data['x_raw'], data['y_raw'], data['z_raw'])
     # print(data['x_a'], data['y_a'], data['z_a'])
 
