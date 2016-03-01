@@ -1,1 +1,1 @@
-Xideco uses a common i2c device library file to control i2c devices. So, if you have a given i2c device attached to either an Arduino, Raspberry Pi, or Beaglebone Black, or even if you have the same i2c device connected to all three, an instance of the 
+Xideco uses a single common i2c device object to communicate with one or more i2c devices on one or more boards. 
