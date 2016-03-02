@@ -26,16 +26,6 @@ xirb
 The command accepts 1 command line options. To see a help screen type: xiab -h
 
 ```
-~$ xirb -h
-usage: xiab [-h] [-b BOARD_NUMBER] 
-
-optional arguments:
-  -h, --help       show this help message and exit
-  -b BOARD_NUMBER  Board Number - 1 through 10
-```
-For version 0.4.0 this will be:
-
-```
 $ ./xirb.py -h
 usage: xirb.py [-h] [-b BOARD_NUMBER] [-r ROUTER_IP_ADDRESS]
 
