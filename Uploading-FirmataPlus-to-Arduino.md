@@ -1,4 +1,7 @@
 **_FirmataPlus_** is a custom enhanced version of StandardFirmata that is included with this distribution.
+
+**Important Note:** The version of FirmataPlus included with the Xideco distribution is an improved version and should be installed over any previous versions.
+
 It provides support for:
 
 1. HC-SR04 Sonar distance devices
