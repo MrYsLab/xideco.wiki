@@ -10,7 +10,7 @@ It provides support for:
 1. Piezo tone generation.
 
 
-It is distributed as a zip file. You can download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
+It is distributed as a zip file. You can download it [here](https://github.com/MrYsLab/xideco/blob/master/Arduino/libraries.zip). Click on the "view raw" button to download.
 
 To install:
 
