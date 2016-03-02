@@ -1,4 +1,4 @@
-[The ADXL345 class]() is provided as a library class that allows control and monitoring of ADXL345 Accelerometers. It is a Xideco Universal i2c implementation that will allow simultaneous use of the ADXL345 on Arduino, Raspberry Pi, and BeagleBone MCUs from a single instance of this class.
+[The ADXL345 class](https://github.com/MrYsLab/xideco/blob/master/xideco/i2c/i2c_devices/adxl345/adxl345.py) is provided as a library class that allows control and monitoring of ADXL345 Accelerometers. It is a Xideco Universal i2c implementation that will allow simultaneous use of the ADXL345 on Arduino, Raspberry Pi, and BeagleBone MCUs from a single instance of this class.
 Range is set to 16 g.
 
 This module will report:
