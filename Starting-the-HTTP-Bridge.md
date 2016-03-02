@@ -10,17 +10,7 @@ xihb
 ```
 
 You should see something like this appear on the console:
-```
-~$ xihb
 
-Scratch Project Files Located at:
-/usr/local/lib/python3.5/dist-packages/xideco/data_files/scratch_files/projects
-
-port_map.py is located at:
-/usr/local/lib/python3.5/dist-packages/xideco/data_files/port_map
-
-```
-For version 0.4.0 this will be changing to:
 
 ```
 ~$ xihb
