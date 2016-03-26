@@ -1,1 +1,1 @@
-![](http://htmlpreview.github.com/?https://github.com/bartaz/impress.js/blob/master/index.html)
+[](http://htmlpreview.github.com/?https://github.com/bartaz/impress.js/blob/master/index.html)
