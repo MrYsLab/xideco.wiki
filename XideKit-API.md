@@ -1,1 +1,1 @@
-![](http://htmlpreview.github.com/?https://github.com/MrYsLab/xideco/blob/master/xideco/xidekit/apidocs/api.html)
+[API](http://htmlpreview.github.com/?https://github.com/MrYsLab/xideco/blob/master/xideco/xidekit/apidocs/api.html)
