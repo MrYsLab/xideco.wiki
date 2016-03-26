@@ -22,5 +22,5 @@
 * [i2c Devices](https://github.com/MrYsLab/xideco/wiki/Using-i2c-Devices)
   * [ADXL345 Accelerometer](https://github.com/MrYsLab/xideco/wiki/ADXL345-Accelerometer)
 * [Xideco Scratch Error Codes](https://github.com/MrYsLab/xideco/wiki/Xideco-Error-Codes)
-* [Xidekit API](https://github.com/MrYsLab/xideco/wiki/XideKit-API)
+* [Xidekit API](https://github.com/MrYsLab/xideco/blob/master/xideco/xidekit/apidocs/api.html)
 * [**Tutorial - Creating a Xideco Twitter Bridge**](https://github.com/MrYsLab/xideco/wiki/Creating-a-Xideco-Twitter-Bridge)
