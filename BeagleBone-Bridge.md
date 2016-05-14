@@ -5,6 +5,7 @@ Before using the BeagleBone Bridge, you will need to install and configure the n
 * [Install Python 3.5 or 3.5.1](http://bohdan-danishevsky.blogspot.com/2015/10/building-python-35-on-raspberry-pi-2.html)  (45 Minutes)
 * [Install ZeroMQ](https://github.com/MrYsLab/xideco/wiki/Installing-ZeroMQ-on-Linux)  (40 Minutes)
 * [Install Xideco](https://github.com/MrYsLab/xideco/wiki/Installing-Xideco) (6 Minutes)
+* Install the Adafruit BBIO library: pip install Adafruit_BBIO
 * [Configure the Xideco Port Map](https://github.com/MrYsLab/xideco/wiki/Configuring-Xideco) (1 Minute)
 
 The command to start the BeagleBone Black Bridge is:
