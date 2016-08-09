@@ -1,4 +1,6 @@
-The Scratch blocks for Xideco are essentially the same as the blocks for [s2aio](https://github.com/MrYsLab/s2aio/wiki/s2aio-Programming-Blocks), with the exception that an additional drop down list has been added to allow you to assoicate an Arduino board with the block.
+The Scratch blocks for Xideco are essentially the same as the blocks for [s2aio](https://github.com/MrYsLab/s2aio/wiki/s2aio-Programming-Blocks), with the exception that an additional drop down list has been added to allow you to assoicate a specific physical board with the block.
+
+These blocks can be used with Arduino, RaspberryPi and BeagleBone boards.
 
 Scratch projects that contain these blocks may be found in the [xideco/data_files/scratch_files/projects directory](https://github.com/MrYsLab/xideco/tree/master/xideco/data_files/scratch_files/projects)
 
