@@ -24,9 +24,9 @@ If you are using linux, here are the build and installation instructions
 1. cd ~
 1. mkdir build
 1. cd build
-1. wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz
-1. tar -zxvf Python-3.5.1.tgz
-1. cd Python-3.5.1
+1. wget https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tgz
+1. tar -zxvf Python-3.5.2.tgz
+1. cd Python-3.5.2
 1. ./configure
 1. make
 1. sudo make install
