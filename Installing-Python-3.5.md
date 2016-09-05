@@ -33,4 +33,4 @@ If you are using linux, here are the build and installation instructions
 
 ### **After Installation Verify The Python Version**
 
-After installation, open a command window and type: **python -V**. You should see **Python 3.5.1** or something similar.
+After installation, open a command window and type: **python -V**. You should see **Python 3.5.2** or something similar.
