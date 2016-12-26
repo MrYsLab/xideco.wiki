@@ -27,7 +27,7 @@ If you are using linux, here are the build and installation instructions
 1. wget https://www.python.org/ftp/python/3.6.0/Python-3.6.0.tgz
 1. tar -zxvf Python-3.6.0.tgz
 1. cd Python-3.6.0
-1. ./configure --enable-optimizations
+1. ./configure
 1. make
 1. sudo make install
 
