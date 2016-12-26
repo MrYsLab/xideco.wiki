@@ -1,6 +1,6 @@
 * [Home](https://github.com/MrYsLab/xideco/wiki)
 * [Before You Install Xideco](https://github.com/MrYsLab/xideco/wiki/Before-You-Install-Xideco)
-  * [Installing Python 3.5](https://github.com/MrYsLab/xideco/wiki/Installing-Python-3.5)
+  * [Installing Python 3.6](https://github.com/MrYsLab/xideco/wiki/Installing-Python-3.5)
   * [Installing the Arduino IDE](https://github.com/MrYsLab/xideco/wiki/Installing-the-Arduino-IDE)
   * [Upload FirmataPlus](https://github.com/MrYsLab/xideco/wiki/Uploading-FirmataPlus-to-Arduino)
   * [Installing the Scratch Off-Line Editor](https://github.com/MrYsLab/xideco/wiki/Installing-The-Scratch-Offline-Editor)
